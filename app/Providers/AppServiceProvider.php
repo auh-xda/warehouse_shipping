@@ -13,7 +13,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        Parcel::observe(ParcelObserver::class);
+//        Parcel::observe(ParcelObserver::class);
     }
 
     /**
