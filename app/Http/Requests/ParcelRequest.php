@@ -27,7 +27,7 @@ class ParcelRequest extends FormRequest
         return [
             'id' => 'sometimes|required|exists:parcels,id',
             'customer_name' => 'required|string',
-            'amount' => 'required|numeric',
+            'total_amount' => 'required|numeric',
         ];
     }
 
